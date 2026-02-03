@@ -1,6 +1,7 @@
 #pragma once
 #include <vector>
 #include <iostream>
+#include <string>
 
 class Tape {
 public:
@@ -8,6 +9,7 @@ public:
 
     bool getCell(int x, int y) const;
     void flipCell(int x, int y);
+    void loadFromFile(const std::string& filename);
 
     friend std::ostream& operator<<(std::ostream&, const Tape&);
 
